@@ -1,0 +1,172 @@
+@import url("https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1170px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.nav {
+  background-color: #2d2d2d;
+}
+.nav_mobile {
+  display: none;
+}
+
+.nav__box {
+  display: flex;
+  justify-content: space-between;
+  height: 75px;
+  align-items: center;
+}
+
+.nav__list {
+  list-style: none;
+  display: flex;
+  gap: 75px;
+}
+
+.nav__list-link {
+  color: #ffffff;
+  text-decoration: none;
+  font-family: quicksand;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 75px;
+}
+
+.nav_logoo {
+  gap: 25px;
+  display: flex;
+  align-items: center;
+}
+
+.intro {
+  background: url(../images/perfume.png) no-repeat center center/cover;
+  height: 731px;
+  /* background-repeat: no-repeat;
+     background-size: cover; */
+  width: 100%;
+  background-position: bottom;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 100px;
+}
+
+.introo__title {
+  font-family: Quicksand;
+  font-weight: 500;
+  font-size: 96px;
+  line-height: 75px;
+  color: #ffffff;
+}
+
+.introo__link {
+  width: 199px;
+  height: 75px;
+  background: #ffffff;
+  font-family: "Quicksand";
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 100%;
+  color: #000000;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+}
+
+.about__left-title {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 100px;
+  font-family: Quicksand;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 65px;
+}
+
+.about__left-text {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 40px;
+  font-family: Quicksand;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 40px;
+  text-align: center;
+  color: #303030;
+}
+
+.collection__title {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 100px;
+  font-family: Quicksand;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 75px;
+  margin-bottom: 80px;
+}
+
+.collection__box {
+  display: flex;
+  gap: 30px;
+}
+
+.collection2__left-title {
+  font-family: Quicksand;
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 30px;
+}
+
+.collection2__left-text {
+  font-family: Quicksand;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 30px;
+  margin-top: 37px;
+  margin-bottom: 80px;
+  width: 459px;
+}
+
+.discover {
+  font-family: Quicksand;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 75px;
+  background-color: #000000;
+  color: #ffffff;
+  width: 160px;
+  height: 75px;
+  border-radius: 15px;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.nimadur {
+  margin-top: 100px;
+}
+
+.nav2 {
+  margin-top: 50px;
+  height: 75px;
+  align-content: center;
+  background-color: #2d2d2d;
+}
